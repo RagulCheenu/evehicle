@@ -33,7 +33,7 @@
                         <a class='btn btn-info w-100' href="addstate.php"><b>Add State</b></a>
                     </div>
                     <div class="col">
-                        <a class='btn btn-info w-100' href="viewcHarge.php"><b>View Charge</b></a><br><br>
+                        <a class='btn btn-info w-100' href="viewcharge.php"><b>View Charge</b></a><br><br>
                         <a class='btn btn-info w-100' href="viewpassbooking.php"><b>View Pass Booking</b></a><br><br>
                         <a class='btn btn-info w-100' href="viewstate.php"><b>View State</b></a><br>
                     </div>
@@ -41,6 +41,6 @@
             </div>
             <div class="col"></div>
         </div>
-    </div>                  
+    </div>
 </body>
 </html>
